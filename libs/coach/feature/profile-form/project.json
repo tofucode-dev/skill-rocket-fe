@@ -1,0 +1,25 @@
+{
+  "root": "libs/coach/feature/profile-form",
+  "sourceRoot": "libs/coach/feature/profile-form/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/coach/feature/profile-form/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coach/feature/profile-form"],
+      "options": {
+        "jestConfig": "libs/coach/feature/profile-form/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

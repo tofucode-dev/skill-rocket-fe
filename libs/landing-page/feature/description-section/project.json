@@ -1,0 +1,25 @@
+{
+  "root": "libs/landing-page/feature/description-section",
+  "sourceRoot": "libs/landing-page/feature/description-section/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/landing-page/feature/description-section/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/landing-page/feature/description-section"],
+      "options": {
+        "jestConfig": "libs/landing-page/feature/description-section/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

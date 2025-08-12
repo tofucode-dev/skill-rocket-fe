@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/tabs",
+  "sourceRoot": "libs/shared/ui/tabs/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/tabs/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/tabs"],
+      "options": {
+        "jestConfig": "libs/shared/ui/tabs/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

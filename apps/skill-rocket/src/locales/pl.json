@@ -1,0 +1,92 @@
+{
+  "hello": "Hello",
+  "shared": {
+    "spot": "spot",
+    "spots": "spots",
+    "uploadFile": "Upload file"
+  },
+  "landingPage": {
+    "title": "I want to <strong>Skill Rocket</strong> my skills in",
+    "letsGo": "Let`s Go",
+    "featuredCoaches": "Featured coaches",
+    "descriptions": {
+      "valorantTitle1": "What is Valorant Coaching?",
+      "valorantDescription1": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "valorantTitle2": "Unlock your full Potential",
+      "valorantDescription2": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "valorantTitle3": "Why coach with Us",
+      "valorantDescription3": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "lolTitle1": "What is LoL Coaching?",
+      "lolDescription1": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "lolTitle2": "Unlock your full Potential",
+      "lolDescription2": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "lolTitle3": "Why coach with Us",
+      "lolDescription3": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "generalTitle1": "What is Coaching?",
+      "generalDescription1": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "generalTitle2": "Unlock your full Potential",
+      "generalDescription2": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris.",
+      "generalTitle3": "Why coach with Us",
+      "generalDescription3": "Mauris tristique dictum sapien, posuere volutpat justo. Duis sodales interdum porttitor. Nulla justo quam, vestibulum vestibulum aliquet posuere, egestas vel arcu. Quisque dictum aliquet ante, eget aliquet enim ullamcorper non. In id neque congue, vehicula tortor eget, sodales ipsum. Curabitur a diam pharetra, convallis turpis a, iaculis tellus. Suspendisse bibendum bibendum arcu, eleifend scelerisque orci aliquam at. Donec malesuada nisl arcu, nec vehicula arcu congue a. Vestibulum id tellus et orci egestas dapibus fringilla eu ante. Nunc aliquet quam et nisi sodales auctor. Donec laoreet aliquet felis. Aliquam pulvinar porta neque sed tristique. In hac habitasse platea dictumst. Pellentesque fringilla iaculis quam, bibendum finibus mauris."
+    }
+  },
+  "navigation": {
+    "profile": "Profile",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "login": {
+    "title": "Login to SkillRocket",
+    "email": "Email address",
+    "emailPlaceholder": "Your email address..",
+    "password": "Password",
+    "passwordPlaceholder": "Your password...",
+    "username": "Username",
+    "usernamePlaceholder": "Your username...",
+    "login": "Login",
+    "notMember": "Not a member?"
+  },
+  "coachProfile": {
+    "profilePicture": "Profile Picture",
+    "rank": "Rank",
+    "rankPlaceholder": "Your Rank...",
+    "roles": "Roles",
+    "rolesPlaceholder": "Your Roles...",
+    "servers": "Servers",
+    "serversPlaceholder": "Your Servers...",
+    "trait": "Trait",
+    "traitPlaceholder": "Your Trait...",
+    "game": "Game",
+    "gamePlaceholder": "Your Game...",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "Your First Name...",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Your Last Name...",
+    "nickname": "Nickname",
+    "nicknamePlaceholder": "Your Nickname...",
+    "price": "Price",
+    "pricePlaceholder": "Your Price...",
+    "discord": "Discord",
+    "discordPlaceholder": "Your Discord...",
+    "languages": "Languages",
+    "languagesPlaceholder": "Your Languages...",
+    "about": "About",
+    "aboutPlaceholder": "Write something about Yourself!",
+    "calendar": "Calendar",
+    "public": "Public"
+  },
+  "register": {
+    "title": "Register to SkillRocket",
+    "alreadyMember": "Already a member?",
+    "register": "Register"
+  },
+  "howItWorks": {
+    "howItWorks": "How it works",
+    "step1": "Create your SkillRocket account.",
+    "step1Description": "Phasellus nec tellus a augue lobortis posuere. Morbi ut nulla eu turpis viverra aliquet vestibulum eu leo. Aliquam faucibus tempus massa.",
+    "step2": "Select your game and find perfect coach.",
+    "step2Description": "Vestibulum ante ipsum primis in faucibus orci. Luctus et ultrices posuere cubilia curae Vestibulum. Urna lectus, rutrum sit amet sollicitudin eget",
+    "step3": "Book your session.",
+    "step3Description": "Sed at tellus id risus pretium elementum vel nec tellus.Curabitur aliquam tortor lectus, dignissim egestas nibh posuere vitae. Nullam consectetur."
+  }
+}

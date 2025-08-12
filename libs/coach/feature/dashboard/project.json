@@ -1,0 +1,23 @@
+{
+  "root": "libs/coach/feature/dashboard",
+  "sourceRoot": "libs/coach/feature/dashboard/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/coach/feature/dashboard/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coach/feature/dashboard"],
+      "options": {
+        "jestConfig": "libs/coach/feature/dashboard/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

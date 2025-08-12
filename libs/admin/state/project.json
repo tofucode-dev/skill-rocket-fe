@@ -1,0 +1,23 @@
+{
+  "root": "libs/admin/state",
+  "sourceRoot": "libs/admin/state/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/admin/state/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/admin/state"],
+      "options": {
+        "jestConfig": "libs/admin/state/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

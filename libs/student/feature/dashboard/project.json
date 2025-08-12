@@ -1,0 +1,25 @@
+{
+  "root": "libs/student/feature/dashboard",
+  "sourceRoot": "libs/student/feature/dashboard/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/student/feature/dashboard/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/student/feature/dashboard"],
+      "options": {
+        "jestConfig": "libs/student/feature/dashboard/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

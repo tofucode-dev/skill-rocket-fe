@@ -1,0 +1,23 @@
+{
+  "root": "libs/coach/feature/profile",
+  "sourceRoot": "libs/coach/feature/profile/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/coach/feature/profile/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coach/feature/profile"],
+      "options": {
+        "jestConfig": "libs/coach/feature/profile/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

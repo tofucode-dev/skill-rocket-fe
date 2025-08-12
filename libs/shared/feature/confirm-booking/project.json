@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/confirm-booking",
+  "sourceRoot": "libs/shared/feature/confirm-booking/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/confirm-booking/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/confirm-booking"],
+      "options": {
+        "jestConfig": "libs/shared/feature/confirm-booking/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

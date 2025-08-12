@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/protected-route",
+  "sourceRoot": "libs/shared/feature/protected-route/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/protected-route/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/protected-route"],
+      "options": {
+        "jestConfig": "libs/shared/feature/protected-route/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

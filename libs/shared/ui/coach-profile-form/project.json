@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/ui/coach-profile-form",
+  "sourceRoot": "libs/shared/ui/coach-profile-form/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/ui/coach-profile-form/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/coach-profile-form"],
+      "options": {
+        "jestConfig": "libs/shared/ui/coach-profile-form/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

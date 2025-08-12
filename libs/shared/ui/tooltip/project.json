@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/tooltip",
+  "sourceRoot": "libs/shared/ui/tooltip/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/tooltip/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/tooltip"],
+      "options": {
+        "jestConfig": "libs/shared/ui/tooltip/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

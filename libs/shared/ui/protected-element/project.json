@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/ui/protected-element",
+  "sourceRoot": "libs/shared/ui/protected-element/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/ui/protected-element/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/protected-element"],
+      "options": {
+        "jestConfig": "libs/shared/ui/protected-element/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

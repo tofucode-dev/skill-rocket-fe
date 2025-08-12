@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/link",
+  "sourceRoot": "libs/shared/ui/link/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/link/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/link"],
+      "options": {
+        "jestConfig": "libs/shared/ui/link/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

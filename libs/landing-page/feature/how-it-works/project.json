@@ -1,0 +1,25 @@
+{
+  "root": "libs/landing-page/feature/how-it-works",
+  "sourceRoot": "libs/landing-page/feature/how-it-works/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/landing-page/feature/how-it-works/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/landing-page/feature/how-it-works"],
+      "options": {
+        "jestConfig": "libs/landing-page/feature/how-it-works/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

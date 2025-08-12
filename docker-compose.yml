@@ -1,0 +1,9 @@
+version: '3.3'
+
+services:
+  re:
+    container_name: skill-rocket
+    image: 'skill-rocket'
+    build: '.'
+    ports:
+      - "80:80"

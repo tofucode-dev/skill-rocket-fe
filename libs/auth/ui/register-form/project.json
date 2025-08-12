@@ -1,0 +1,23 @@
+{
+  "root": "libs/auth/ui/register-form",
+  "sourceRoot": "libs/auth/ui/register-form/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/auth/ui/register-form/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/auth/ui/register-form"],
+      "options": {
+        "jestConfig": "libs/auth/ui/register-form/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

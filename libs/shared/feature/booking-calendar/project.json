@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/booking-calendar",
+  "sourceRoot": "libs/shared/feature/booking-calendar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/booking-calendar/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/booking-calendar"],
+      "options": {
+        "jestConfig": "libs/shared/feature/booking-calendar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

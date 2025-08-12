@@ -1,0 +1,23 @@
+{
+  "root": "libs/coaches/state",
+  "sourceRoot": "libs/coaches/state/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/coaches/state/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coaches/state"],
+      "options": {
+        "jestConfig": "libs/coaches/state/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

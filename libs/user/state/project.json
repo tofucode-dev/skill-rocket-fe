@@ -1,0 +1,23 @@
+{
+  "root": "libs/user/state",
+  "sourceRoot": "libs/user/state/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/user/state/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/user/state"],
+      "options": {
+        "jestConfig": "libs/user/state/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

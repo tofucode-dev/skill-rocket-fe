@@ -1,0 +1,25 @@
+{
+  "root": "libs/coaches/feature/valorant-coach",
+  "sourceRoot": "libs/coaches/feature/valorant-coach/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/coaches/feature/valorant-coach/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coaches/feature/valorant-coach"],
+      "options": {
+        "jestConfig": "libs/coaches/feature/valorant-coach/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

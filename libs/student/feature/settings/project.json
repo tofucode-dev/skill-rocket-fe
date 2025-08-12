@@ -1,0 +1,25 @@
+{
+  "root": "libs/student/feature/settings",
+  "sourceRoot": "libs/student/feature/settings/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/student/feature/settings/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/student/feature/settings"],
+      "options": {
+        "jestConfig": "libs/student/feature/settings/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

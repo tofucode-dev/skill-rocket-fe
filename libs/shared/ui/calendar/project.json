@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/calendar",
+  "sourceRoot": "libs/shared/ui/calendar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/calendar/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/calendar"],
+      "options": {
+        "jestConfig": "libs/shared/ui/calendar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

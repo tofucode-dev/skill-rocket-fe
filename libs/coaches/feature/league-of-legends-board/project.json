@@ -1,0 +1,25 @@
+{
+  "root": "libs/coaches/feature/league-of-legends-board",
+  "sourceRoot": "libs/coaches/feature/league-of-legends-board/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/coaches/feature/league-of-legends-board/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coaches/feature/league-of-legends-board"],
+      "options": {
+        "jestConfig": "libs/coaches/feature/league-of-legends-board/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

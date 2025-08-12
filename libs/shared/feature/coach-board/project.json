@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/coach-board",
+  "sourceRoot": "libs/shared/feature/coach-board/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/coach-board/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/coach-board"],
+      "options": {
+        "jestConfig": "libs/shared/feature/coach-board/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

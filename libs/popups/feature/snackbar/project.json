@@ -1,0 +1,25 @@
+{
+  "root": "libs/popups/feature/snackbar",
+  "sourceRoot": "libs/popups/feature/snackbar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/popups/feature/snackbar/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/popups/feature/snackbar"],
+      "options": {
+        "jestConfig": "libs/popups/feature/snackbar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

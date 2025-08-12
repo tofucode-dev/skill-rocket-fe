@@ -1,0 +1,25 @@
+{
+  "root": "libs/student/feature/routing",
+  "sourceRoot": "libs/student/feature/routing/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/student/feature/routing/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/student/feature/routing"],
+      "options": {
+        "jestConfig": "libs/student/feature/routing/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

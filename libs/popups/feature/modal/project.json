@@ -1,0 +1,23 @@
+{
+  "root": "libs/popups/feature/modal",
+  "sourceRoot": "libs/popups/feature/modal/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/popups/feature/modal/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/popups/feature/modal"],
+      "options": {
+        "jestConfig": "libs/popups/feature/modal/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

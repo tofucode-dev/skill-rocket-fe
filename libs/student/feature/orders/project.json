@@ -1,0 +1,23 @@
+{
+  "root": "libs/student/feature/orders",
+  "sourceRoot": "libs/student/feature/orders/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/student/feature/orders/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/student/feature/orders"],
+      "options": {
+        "jestConfig": "libs/student/feature/orders/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

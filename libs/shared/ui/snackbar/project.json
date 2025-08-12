@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/snackbar",
+  "sourceRoot": "libs/shared/ui/snackbar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/snackbar/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/snackbar"],
+      "options": {
+        "jestConfig": "libs/shared/ui/snackbar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

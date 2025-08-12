@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/coach-card",
+  "sourceRoot": "libs/shared/ui/coach-card/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/coach-card/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/coach-card"],
+      "options": {
+        "jestConfig": "libs/shared/ui/coach-card/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

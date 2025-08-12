@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/hour-picker",
+  "sourceRoot": "libs/shared/ui/hour-picker/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/hour-picker/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/hour-picker"],
+      "options": {
+        "jestConfig": "libs/shared/ui/hour-picker/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

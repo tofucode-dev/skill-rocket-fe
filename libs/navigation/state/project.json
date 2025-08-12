@@ -1,0 +1,23 @@
+{
+  "root": "libs/navigation/state",
+  "sourceRoot": "libs/navigation/state/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/navigation/state/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/navigation/state"],
+      "options": {
+        "jestConfig": "libs/navigation/state/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

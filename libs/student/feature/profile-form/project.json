@@ -1,0 +1,25 @@
+{
+  "root": "libs/student/feature/profile-form",
+  "sourceRoot": "libs/student/feature/profile-form/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/student/feature/profile-form/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/student/feature/profile-form"],
+      "options": {
+        "jestConfig": "libs/student/feature/profile-form/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

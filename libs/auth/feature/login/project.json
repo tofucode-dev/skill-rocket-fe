@@ -1,0 +1,23 @@
+{
+  "root": "libs/auth/feature/login",
+  "sourceRoot": "libs/auth/feature/login/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/auth/feature/login/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/auth/feature/login"],
+      "options": {
+        "jestConfig": "libs/auth/feature/login/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

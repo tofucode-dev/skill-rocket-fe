@@ -1,0 +1,80 @@
+{
+  "root": "apps/skill-rocket",
+  "sourceRoot": "apps/skill-rocket/src",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "@nrwl/web:webpack",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "compiler": "babel",
+        "outputPath": "dist/apps/skill-rocket",
+        "index": "apps/skill-rocket/src/index.html",
+        "baseHref": "/",
+        "main": "apps/skill-rocket/src/main.tsx",
+        "polyfills": "apps/skill-rocket/src/polyfills.ts",
+        "tsConfig": "apps/skill-rocket/tsconfig.app.json",
+        "assets": [
+          "apps/skill-rocket/src/favicon.ico",
+          "apps/skill-rocket/src/assets",
+          "apps/skill-rocket/src/locales",
+          {
+            "input": "libs/shared/images/src/lib",
+            "glob": "**/*.**",
+            "output": "assets"
+          }
+        ],
+        "styles": [],
+        "scripts": [],
+        "webpackConfig": "@nrwl/react/plugins/webpack"
+      },
+      "configurations": {
+        "production": {
+          "fileReplacements": [
+            {
+              "replace": "apps/skill-rocket/src/environments/environment.ts",
+              "with": "apps/skill-rocket/src/environments/environment.prod.ts"
+            }
+          ],
+          "optimization": true,
+          "outputHashing": "all",
+          "sourceMap": false,
+          "namedChunks": false,
+          "extractLicenses": true,
+          "vendorChunk": false
+        }
+      }
+    },
+    "serve": {
+      "executor": "@nrwl/web:dev-server",
+      "options": {
+        "buildTarget": "skill-rocket:build",
+        "hmr": true
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "skill-rocket:build:production",
+          "hmr": false
+        }
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["apps/skill-rocket/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/apps/skill-rocket"],
+      "options": {
+        "jestConfig": "apps/skill-rocket/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["shared-images"]
+}

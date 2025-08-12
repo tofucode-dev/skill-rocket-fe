@@ -1,0 +1,25 @@
+{
+  "root": "libs/navigation/feature/app-bar",
+  "sourceRoot": "libs/navigation/feature/app-bar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/navigation/feature/app-bar/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/navigation/feature/app-bar"],
+      "options": {
+        "jestConfig": "libs/navigation/feature/app-bar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

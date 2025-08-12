@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/delete-user",
+  "sourceRoot": "libs/shared/feature/delete-user/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/delete-user/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/delete-user"],
+      "options": {
+        "jestConfig": "libs/shared/feature/delete-user/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

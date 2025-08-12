@@ -1,0 +1,25 @@
+{
+  "root": "libs/coaches/feature/routing",
+  "sourceRoot": "libs/coaches/feature/routing/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/coaches/feature/routing/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coaches/feature/routing"],
+      "options": {
+        "jestConfig": "libs/coaches/feature/routing/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

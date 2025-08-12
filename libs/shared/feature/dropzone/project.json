@@ -1,0 +1,25 @@
+{
+  "root": "libs/shared/feature/dropzone",
+  "sourceRoot": "libs/shared/feature/dropzone/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/shared/feature/dropzone/**/*.{ts,tsx,js,jsx}"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/feature/dropzone"],
+      "options": {
+        "jestConfig": "libs/shared/feature/dropzone/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "root": "libs/popups/state",
+  "sourceRoot": "libs/popups/state/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/popups/state/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/popups/state"],
+      "options": {
+        "jestConfig": "libs/popups/state/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

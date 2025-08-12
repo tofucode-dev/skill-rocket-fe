@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/drawer",
+  "sourceRoot": "libs/shared/ui/drawer/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/drawer/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/drawer"],
+      "options": {
+        "jestConfig": "libs/shared/ui/drawer/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

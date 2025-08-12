@@ -1,0 +1,23 @@
+{
+  "root": "libs/auth/ui/container-card",
+  "sourceRoot": "libs/auth/ui/container-card/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/auth/ui/container-card/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/auth/ui/container-card"],
+      "options": {
+        "jestConfig": "libs/auth/ui/container-card/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

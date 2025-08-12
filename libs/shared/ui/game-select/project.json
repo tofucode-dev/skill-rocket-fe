@@ -1,0 +1,23 @@
+{
+  "root": "libs/shared/ui/game-select",
+  "sourceRoot": "libs/shared/ui/game-select/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/shared/ui/game-select/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/shared/ui/game-select"],
+      "options": {
+        "jestConfig": "libs/shared/ui/game-select/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

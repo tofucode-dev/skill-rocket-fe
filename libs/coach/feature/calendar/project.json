@@ -1,0 +1,23 @@
+{
+  "root": "libs/coach/feature/calendar",
+  "sourceRoot": "libs/coach/feature/calendar/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/coach/feature/calendar/**/*.{ts,tsx,js,jsx}"]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["coverage/libs/coach/feature/calendar"],
+      "options": {
+        "jestConfig": "libs/coach/feature/calendar/jest.config.js",
+        "passWithNoTests": true
+      }
+    }
+  }
+}

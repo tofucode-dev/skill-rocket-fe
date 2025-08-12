@@ -1,0 +1,234 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2017", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@skill-rocket-fe/admin/feature/coach-profile": [
+        "libs/admin/feature/coach-profile/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/feature/dashboard": [
+        "libs/admin/feature/dashboard/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/feature/orders": [
+        "libs/admin/feature/orders/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/feature/routing": [
+        "libs/admin/feature/routing/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/feature/student-profile": [
+        "libs/admin/feature/student-profile/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/feature/users": [
+        "libs/admin/feature/users/src/index.ts"
+      ],
+      "@skill-rocket-fe/admin/state": ["libs/admin/state/src/index.ts"],
+      "@skill-rocket-fe/auth/feature/login": [
+        "libs/auth/feature/login/src/index.ts"
+      ],
+      "@skill-rocket-fe/auth/feature/register": [
+        "libs/auth/feature/register/src/index.ts"
+      ],
+      "@skill-rocket-fe/auth/state": ["libs/auth/state/src/index.ts"],
+      "@skill-rocket-fe/auth/ui/container-card": [
+        "libs/auth/ui/container-card/src/index.ts"
+      ],
+      "@skill-rocket-fe/auth/ui/login-form": [
+        "libs/auth/ui/login-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/auth/ui/register-form": [
+        "libs/auth/ui/register-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/calendar": [
+        "libs/coach/feature/calendar/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/dashboard": [
+        "libs/coach/feature/dashboard/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/orders": [
+        "libs/coach/feature/orders/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/profile": [
+        "libs/coach/feature/profile/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/profile-form": [
+        "libs/coach/feature/profile-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/feature/routing": [
+        "libs/coach/feature/routing/src/index.ts"
+      ],
+      "@skill-rocket-fe/coach/state": ["libs/coach/state/src/index.ts"],
+      "@skill-rocket-fe/coaches/feature/league-of-legends-board": [
+        "libs/coaches/feature/league-of-legends-board/src/index.ts"
+      ],
+      "@skill-rocket-fe/coaches/feature/league-of-legends-coach": [
+        "libs/coaches/feature/league-of-legends-coach/src/index.ts"
+      ],
+      "@skill-rocket-fe/coaches/feature/routing": [
+        "libs/coaches/feature/routing/src/index.ts"
+      ],
+      "@skill-rocket-fe/coaches/feature/valorant-board": [
+        "libs/coaches/feature/valorant-board/src/index.ts"
+      ],
+      "@skill-rocket-fe/coaches/feature/valorant-coach": [
+        "libs/coaches/feature/valorant-coach/src/index.ts"
+      ],
+      "@skill-rocket-fe/coaches/state": ["libs/coaches/state/src/index.ts"],
+      "@skill-rocket-fe/landing-page/feature/background-video": [
+        "libs/landing-page/feature/background-video/src/index.ts"
+      ],
+      "@skill-rocket-fe/landing-page/feature/description-section": [
+        "libs/landing-page/feature/description-section/src/index.ts"
+      ],
+      "@skill-rocket-fe/landing-page/feature/featured-coaches-section": [
+        "libs/landing-page/feature/featured-coaches-section/src/index.ts"
+      ],
+      "@skill-rocket-fe/landing-page/feature/game-select-section": [
+        "libs/landing-page/feature/game-select-section/src/index.ts"
+      ],
+      "@skill-rocket-fe/landing-page/feature/how-it-works": [
+        "libs/landing-page/feature/how-it-works/src/index.ts"
+      ],
+      "@skill-rocket-fe/landing-page/feature/landing-page": [
+        "libs/landing-page/feature/landing-page/src/index.ts"
+      ],
+      "@skill-rocket-fe/navigation/feature/app-bar": [
+        "libs/navigation/feature/app-bar/src/index.ts"
+      ],
+      "@skill-rocket-fe/navigation/state": [
+        "libs/navigation/state/src/index.ts"
+      ],
+      "@skill-rocket-fe/popups/feature/modal": [
+        "libs/popups/feature/modal/src/index.ts"
+      ],
+      "@skill-rocket-fe/popups/feature/snackbar": [
+        "libs/popups/feature/snackbar/src/index.ts"
+      ],
+      "@skill-rocket-fe/popups/state": ["libs/popups/state/src/index.ts"],
+      "@skill-rocket-fe/shared/api": ["libs/shared/api/src/index.ts"],
+      "@skill-rocket-fe/shared/constants": [
+        "libs/shared/constants/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/booking-calendar": [
+        "libs/shared/feature/booking-calendar/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/coach-board": [
+        "libs/shared/feature/coach-board/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/coach-page": [
+        "libs/shared/feature/coach-page/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/confirm-booking": [
+        "libs/shared/feature/confirm-booking/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/delete-user": [
+        "libs/shared/feature/delete-user/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/dropzone": [
+        "libs/shared/feature/dropzone/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/protected-route": [
+        "libs/shared/feature/protected-route/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/feature/user-settings": [
+        "libs/shared/feature/user-settings/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/hooks": ["libs/shared/hooks/src/index.ts"],
+      "@skill-rocket-fe/shared/images": ["libs/shared/images/src/index.ts"],
+      "@skill-rocket-fe/shared/theme": ["libs/shared/theme/src/index.ts"],
+      "@skill-rocket-fe/shared/types": ["libs/shared/types/src/index.ts"],
+      "@skill-rocket-fe/shared/ui/button": [
+        "libs/shared/ui/button/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/calendar": [
+        "libs/shared/ui/calendar/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/coach-card": [
+        "libs/shared/ui/coach-card/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/coach-profile-form": [
+        "libs/shared/ui/coach-profile-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/container-card": [
+        "libs/shared/ui/container-card/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/drawer": [
+        "libs/shared/ui/drawer/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/footer": [
+        "libs/shared/ui/footer/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/game-select": [
+        "libs/shared/ui/game-select/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/hour-picker": [
+        "libs/shared/ui/hour-picker/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/icons": ["libs/shared/ui/icons/src/index.ts"],
+      "@skill-rocket-fe/shared/ui/link": ["libs/shared/ui/link/src/index.ts"],
+      "@skill-rocket-fe/shared/ui/popper": [
+        "libs/shared/ui/popper/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/profile-picture-field": [
+        "libs/shared/ui/profile-picture-field/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/protected-element": [
+        "libs/shared/ui/protected-element/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/select": [
+        "libs/shared/ui/select/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/snackbar": [
+        "libs/shared/ui/snackbar/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/student-profile-form": [
+        "libs/shared/ui/student-profile-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/table": ["libs/shared/ui/table/src/index.ts"],
+      "@skill-rocket-fe/shared/ui/tabs": ["libs/shared/ui/tabs/src/index.ts"],
+      "@skill-rocket-fe/shared/ui/text-editor": [
+        "libs/shared/ui/text-editor/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/text-field": [
+        "libs/shared/ui/text-field/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/tooltip": [
+        "libs/shared/ui/tooltip/src/index.ts"
+      ],
+      "@skill-rocket-fe/shared/ui/video": ["libs/shared/ui/video/src/index.ts"],
+      "@skill-rocket-fe/shared/utils": ["libs/shared/utils/src/index.ts"],
+      "@skill-rocket-fe/student/feature/dashboard": [
+        "libs/student/feature/dashboard/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/feature/orders": [
+        "libs/student/feature/orders/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/feature/profile": [
+        "libs/student/feature/profile/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/feature/profile-form": [
+        "libs/student/feature/profile-form/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/feature/routing": [
+        "libs/student/feature/routing/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/feature/settings": [
+        "libs/student/feature/settings/src/index.ts"
+      ],
+      "@skill-rocket-fe/student/state": ["libs/student/state/src/index.ts"],
+      "@skill-rocket-fe/user/state": ["libs/user/state/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
